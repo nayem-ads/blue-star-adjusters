@@ -14,7 +14,7 @@ export const hero = {
   eyebrow: 'Everything You Owned. Accounted For.',
   title: 'Personal Property Insurance Claims for Contents and Valuables',
   titleClass: 'bs-cv-h1 lg:t-display-l lg:w-[960px]',
-  lead: 'A personal property insurance claim pays for what was inside the house: furniture, clothing, books, art, wine. The carrier pays against a list. We build the inventory room by room, give art, wine and antiques specialized valuation, and go after the depreciation held back on a replacement cost policy.',
+  lead: 'A personal property insurance claim pays for what is inside the house: furniture, clothing, books, art, wine. The carrier pays against a list. We build the inventory room by room, give art, wine and antiques specialized valuation, and go after the depreciation held back on a replacement cost policy.',
   caption: false,
   nodes: {
     section: ['230:699', '230:1107'], img: ['230:700', '230:1108'], content: ['230:704', '230:1135'],

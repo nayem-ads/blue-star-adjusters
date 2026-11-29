@@ -79,13 +79,20 @@ const CREDENTIALS = {
     identifier: '3579947',
     recognizedBy: { '@type': 'GovernmentOrganization', name: 'Texas Department of Insurance', url: 'https://www.sircon.com/Texas' },
   },
+  ID: {
+    '@type': 'EducationalOccupationalCredential',
+    name: 'Idaho Public Adjuster Firm License No. 3004569453',
+    credentialCategory: 'Public Adjuster Firm License',
+    identifier: '3004569453',
+    recognizedBy: { '@type': 'GovernmentOrganization', name: 'Idaho Department of Insurance', url: 'https://sbs.naic.org/solar-web/pages/public/stateBasedSearch.jsf?state=ID' },
+  },
 };
 
 const HOURS = [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '17:00' }];
 const HEAD_ADDRESS = { '@type': 'PostalAddress', streetAddress: '1610 R Street, Suite 300', addressLocality: 'Sacramento', addressRegion: 'CA', postalCode: '95811', addressCountry: 'US' };
 const NEWPORT_ADDRESS = { '@type': 'PostalAddress', streetAddress: '4695 MacArthur Court, 11th Floor', addressLocality: 'Newport Beach', addressRegion: 'CA', postalCode: '92660', addressCountry: 'US' };
 const DENVER_ADDRESS = { '@type': 'PostalAddress', streetAddress: '2301 Blake Street, Ste 100', addressLocality: 'Denver', addressRegion: 'CO', postalCode: '80205', addressCountry: 'US' };
-const STATES_SERVED = ['California', 'Nevada', 'Oregon', 'Washington', 'Arizona', 'Colorado', 'Utah', 'North Dakota', 'Texas'].map((name) => ({ '@type': 'State', name }));
+const STATES_SERVED = ['California', 'Nevada', 'Oregon', 'Washington', 'Arizona', 'Colorado', 'Utah', 'North Dakota', 'Texas', 'Idaho'].map((name) => ({ '@type': 'State', name }));
 const ASSOCIATIONS = [
   { '@type': 'Organization', name: 'National Association of Public Insurance Adjusters (NAPIA)', url: 'https://www.napia.com/' },
   { '@type': 'Organization', name: 'Pacific Coast Association of Public Insurance Adjusters (PCAPIA)', url: 'https://www.pcapia.org/' },
@@ -123,7 +130,7 @@ const ORG = {
     telephone: '+1-888-971-2524',
     email: 'mike@bluestaradjusters.com',
     contactType: 'customer service',
-    areaServed: ['US-CA', 'US-NV', 'US-OR', 'US-WA', 'US-AZ', 'US-CO', 'US-UT', 'US-ND', 'US-TX'],
+    areaServed: ['US-CA', 'US-NV', 'US-OR', 'US-WA', 'US-AZ', 'US-CO', 'US-UT', 'US-ND', 'US-TX', 'US-ID'],
     availableLanguage: ['English'],
   }],
   founder: { '@id': PERSON_ID },
@@ -422,7 +429,7 @@ export default function seoSchema() {
 
         const llmsHeader = `# Blue Star Adjusters
 
-> Blue Star Adjusters LLC is a licensed public adjusting firm representing policyholders (homeowners and businesses)—never insurance companies—on property damage insurance claims across California, Nevada, Oregon, Washington, Arizona, Colorado, Utah, North Dakota, and Texas. A senior adjuster leads every claim from initial review to final settlement. No upfront cost; contingency fee based on recovery.
+> Blue Star Adjusters LLC is a licensed public adjusting firm representing policyholders (homeowners and businesses)—never insurance companies—on property damage insurance claims across California, Nevada, Oregon, Washington, Arizona, Colorado, Utah, North Dakota, Texas, and Idaho. A senior adjuster leads every claim from initial review to final settlement. No upfront cost; contingency fee based on recovery.
 
 ## Firm Details & Verified Licenses
 - **Founding Principal:** Michael Rapport
@@ -433,7 +440,7 @@ export default function seoSchema() {
 - **Hours:** Monday to Friday, 9 AM to 5 PM Pacific (same business day callback)
 - **Email:** mike@bluestaradjusters.com
 - **Associations:** National Association of Public Insurance Adjusters (NAPIA), Pacific Coast Association of Public Insurance Adjusters (PCAPIA)
-- **State Firm Licenses (9 States):**
+- **State Firm Licenses (10 States):**
   - California: CA DOI License No. 6015234
   - Nevada: Firm License No. 4263596
   - Oregon: Firm License No. 3004448214
@@ -443,6 +450,7 @@ export default function seoSchema() {
   - Utah: Firm License No. 1141455
   - North Dakota: Firm License No. 3004515634
   - Texas: Firm License No. 3579947
+  - Idaho: Firm License No. 3004569453
 - **Local Office Lines (9 Offices):**
   - Sacramento, CA: (916) 507-1005
   - Santa Monica / Los Angeles, CA: (213) 572-6005
@@ -455,7 +463,7 @@ export default function seoSchema() {
   - Denver, CO: (720) 741-7858
 - **Statewide Lines:**
   - Utah Statewide Line: (385) 355-7730
-  - North Dakota & Texas Toll-Free Line: (888) 971-2524
+  - North Dakota, Texas & Idaho Toll-Free Line: (888) 971-2524
 `;
 
         const llmsPages = live.map((p) => `- [${p.title}](${SITE}${p.route}): ${p.desc}`).join('\n');

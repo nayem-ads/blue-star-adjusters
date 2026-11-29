@@ -16,6 +16,7 @@ export const FIRM_LICENSES = [
   { state: 'Utah', code: 'UT', no: '1141455', label: 'UT License #1141455' },
   { state: 'North Dakota', code: 'ND', no: '3004515634', label: 'ND License #3004515634' },
   { state: 'Texas', code: 'TX', no: '3579947', label: 'TX License #3579947' },
+  { state: 'Idaho', code: 'ID', no: '3004569453', label: 'ID License #3004569453' },
 ] as const;
 
 export const ROUTES = {

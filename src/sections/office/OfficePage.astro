@@ -30,7 +30,7 @@ const site = String(Astro.site ?? 'https://bluestaradjusters.com').replace(/\/$/
 const row = (k: string) => d.office.rows.find((r) => r.kind === k)?.value;
 const STATES: Record<string, string> = {
   CA: 'California', NV: 'Nevada', OR: 'Oregon', WA: 'Washington',
-  AZ: 'Arizona', CO: 'Colorado', UT: 'Utah', ND: 'North Dakota', TX: 'Texas',
+  AZ: 'Arizona', CO: 'Colorado', UT: 'Utah', ND: 'North Dakota', TX: 'Texas', ID: 'Idaho',
 };
 const OFFICE_ADDRESSES: Record<string, Record<string, string>> = {
   Sacramento: { '@type': 'PostalAddress', streetAddress: '1610 R Street, Suite 300', addressLocality: 'Sacramento', addressRegion: 'CA', postalCode: '95811', addressCountry: 'US' },

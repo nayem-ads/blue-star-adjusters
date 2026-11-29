@@ -42,7 +42,7 @@ const offices: Office[] = [
 const states = [
   { s: 'CA', d: '128:5016', m: '135:1538', w: 38, wm: 36 }, { s: 'NV', d: '128:5018', m: '135:1540', w: 39, wm: 37 }, { s: 'OR', d: '128:5020', m: '135:1542', w: 39, wm: 38 },
   { s: 'WA', d: '128:5022', m: '135:1544', w: 43, wm: 41 }, { s: 'AZ', d: '128:5024', m: '135:1546', w: 37, wm: 36 }, { s: 'CO', w: 38, wm: 36 },
-  { s: 'UT', w: 37, wm: 35 }, { s: 'ND', w: 39, wm: 37 }, { s: 'TX', w: 36, wm: 35 },
+  { s: 'UT', w: 37, wm: 35 }, { s: 'ND', w: 39, wm: 37 }, { s: 'TX', w: 36, wm: 35 }, { s: 'ID', w: 34, wm: 32 },
 ];
 const chipW: Record<string, [number, number]> = { CA: [36, 34], NV: [37, 35], OR: [37, 36], WA: [41, 39], AZ: [35, 34], CO: [36, 34], 'Head office': [95, 89] };
 const cw = (k: string) => `--w:${chipW[k][0]}px;--wm:${chipW[k][1]}px`;
@@ -95,8 +95,8 @@ const intro = 'With offices in Santa Monica, Sacramento, San Francisco, Newport 
     </div>
 
     <div class="mt-[40px] lg:mt-[64px] border-t-2 border-navy pt-[24px] lg:pt-[32px] lg:flex lg:gap-[48px] lg:items-start">
-      <p class="m-0 tm-h3 lg:t-h3 text-navy lg:w-[368px] lg:shrink-0">Utah, North Dakota and Texas.</p>
-      <p class="m-0 mt-[12px] lg:mt-[4px] tm-body lg:t-body text-ink tabular-nums">Utah statewide line: <a href="tel:+13853557730" class="ct-inl">(385) 355-7730</a> · North Dakota and Texas: <a href={PHONE_TEL} class="ct-inl">{PHONE_DISPLAY}</a>. Firm licenses: CA DOI #6015234 · NV #4263596 · OR #3004448214 · WA #1382428 · AZ #3004469742 · CO #969283 · UT #1141455 · ND #3004515634 · TX #3579947. <a href="/locations/" class="ct-inl">See all offices and state rules</a></p>
+      <p class="m-0 tm-h3 lg:t-h3 text-navy lg:w-[368px] lg:shrink-0">Utah, North Dakota, Texas and Idaho.</p>
+      <p class="m-0 mt-[12px] lg:mt-[4px] tm-body lg:t-body text-ink tabular-nums">Utah statewide line: <a href="tel:+13853557730" class="ct-inl">(385) 355-7730</a> · North Dakota, Texas and Idaho: <a href={PHONE_TEL} class="ct-inl">{PHONE_DISPLAY}</a>. Firm licenses: CA DOI #6015234 · NV #4263596 · OR #3004448214 · WA #1382428 · AZ #3004469742 · CO #969283 · UT #1141455 · ND #3004515634 · TX #3579947 · ID #3004569453. <a href="/locations/" class="ct-inl">See all offices and state rules</a></p>
     </div>
   </div>
 </section>

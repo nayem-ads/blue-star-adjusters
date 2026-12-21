@@ -1,0 +1,26 @@
+# Hostinger (Apache/LiteSpeed) config. Mirrors public/serve.json, which only the Node `serve` host reads.
+
+ErrorDocument 404 /404.html
+DirectoryIndex index.html
+
+<IfModule mod_headers.c>
+  # Hashed build assets never change
+  <If "%{REQUEST_URI} =~ m#^/_astro/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+  # Images, video, svg: 30 days
+  <If "%{REQUEST_URI} =~ m#^/img/# || %{REQUEST_URI} =~ m#\.(mp4|jpg|svg)$#">
+    Header set Cache-Control "public, max-age=2592000"
+  </If>
+  # Crawler files always revalidate
+  <If "%{REQUEST_URI} =~ m#^/(robots\.txt|sitemap\.xml|sitemap-index\.xml|llms\.txt|llms-full\.txt)$#">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </If>
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType video/mp4 .mp4
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
+  AddType text/plain .txt
+</IfModule>

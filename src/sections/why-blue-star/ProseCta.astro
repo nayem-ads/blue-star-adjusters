@@ -32,7 +32,7 @@ const { chip, title, id, body = [], list = [], after = [], note, bg = 'paper' } 
       )}
       {after.map((p) => <p class="m-0 mt-[16px] lg:mt-[20px] text-ink tm-body lg:t-lead" set:html={md(p)} />)}
       {note && <p class="m-0 mt-[24px] t-caption text-muted" set:html={md(note)} />}
-      <div class="flex flex-col gap-[12px] mt-[32px] lg:flex-row lg:gap-[16px] lg:mt-[40px]">
+      <div class="flex flex-col gap-[12px] mt-[32px] lg:flex-row lg:flex-wrap lg:gap-[16px] lg:mt-[40px]">
         <Button href={ROUTES.freeClaimReview} variant="solid" class="h-[56px] w-full lg:h-[52px] lg:w-[253px]">Schedule a Free Review</Button>
         <Button href={PHONE_TEL} variant="outline" icon="phone" class="h-[56px] w-full lg:h-[52px] lg:w-[235px]">Call {PHONE_DISPLAY}</Button>
       </div>

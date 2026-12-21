@@ -48,6 +48,10 @@ import CropMarks from './CropMarks.astro';
   .hiw-card__lead { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 30px; }
   .hiw-card__em { font-weight: 600; color: var(--color-navy); text-decoration: underline 3px solid var(--color-royal); text-decoration-skip-ink: none; }
   .hiw-card__body { font-family: var(--font-body); font-size: 16px; line-height: 26px; }
+  /* Below the 390 mobile frame, shrink the excerpt as one piece so it never runs off narrow phones. */
+  @media (max-width: 389px) { .hiw-excerpt { zoom: .94; } }
+  @media (max-width: 358px) { .hiw-excerpt { zoom: .88; } }
+  @media (max-width: 338px) { .hiw-excerpt { zoom: .82; } }
   @media (min-width: 1024px) {
     .hiw-excerpt__rot { top: calc(50% - 13.91px); width: 664px; height: 432px; }
     .hiw-card { left: 32px; top: 32px; width: 600px; padding: 56px 56px 56px 72px; }

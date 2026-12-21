@@ -71,6 +71,8 @@ const mail = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke
   @media (min-width: 64rem) { .ct-grid { padding-bottom: 16px; } }
   .ct-bigcall__num { font-family: var(--font-display); font-weight: 700; font-size: 48px; line-height: 48px; letter-spacing: -0.03em; width: 316px; white-space: nowrap; }
   .ct-bigcall__line { width: 316px; }
+  /* Narrow phones (under 356px): one step smaller so the number stays inside the screen. */
+  @media (max-width: 355px) { .ct-bigcall__num { font-size: 42px; line-height: 44px; width: 277px; } .ct-bigcall__line { width: 277px; } }
   @media (min-width: 64rem) { .ct-bigcall__num { font-size: 88px; line-height: 88px; letter-spacing: -2.64px; width: 579px; } .ct-bigcall__line { width: 579px; } }
   .ct-bigcall:hover .ct-bigcall__num, .ct-bigcall:focus-visible .ct-bigcall__num { color: var(--color-royal); }
   @media (min-width: 64rem) and (max-width: 79.999rem) {

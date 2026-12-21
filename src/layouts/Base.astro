@@ -11,6 +11,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script is:inline>
+      // Motion on only when allowed; if the motion script never arrives, show everything after 3s.
+      (function(){var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('mo');setTimeout(function(){if(!window.__moReady)d.classList.remove('mo')},3000)}})();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
@@ -36,5 +40,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
   </head>
   <body class={bodyClass}>
     <slot />
+    <script>import '../scripts/motion.ts';</script>
   </body>
 </html>

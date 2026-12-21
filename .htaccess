@@ -13,14 +13,10 @@ DirectoryIndex index.html
     Header set Cache-Control "public, max-age=2592000"
   </If>
   # Crawler files always revalidate
-  <If "%{REQUEST_URI} =~ m#^/(robots\.txt|sitemap\.xml|sitemap-index\.xml|llms\.txt|llms-full\.txt)$#">
+  <FilesMatch "^(robots\.txt|sitemap\.xml|sitemap-index\.xml|llms\.txt|llms-full\.txt)$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
-  </If>
+  </FilesMatch>
 </IfModule>
 
-<IfModule mod_mime.c>
-  AddType video/mp4 .mp4
-  AddType image/webp .webp
-  AddType image/svg+xml .svg
-  AddType text/plain .txt
-</IfModule>
+# Hostinger's placeholder page is not part of the site
+RedirectMatch 404 ^/default\.php$

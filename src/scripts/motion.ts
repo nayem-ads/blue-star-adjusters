@@ -8,7 +8,8 @@ window.__moReady = true;
 
 if (root.classList.contains('mo')) {
   // Must match the selectors in global.css.
-  const T = 'h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,.bs-btn,img';
+  // Accordions (details) and swipeable rows reveal as one unit; what is inside them is never hidden.
+  const T = 'h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,details,.bs-btn,.overflow-x-auto,.ct-scroller,.hb-photorow,img';
   const SKIP = `${T},.bs-callbar,[data-menu],.bs-header,video`;
   const LINE = '[aria-hidden="true"]:is(.h-px,.h-\\[2px\\])';
   const CROP = '[aria-hidden="true"].pointer-events-none:has(> span.bg-royal)';

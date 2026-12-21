@@ -82,21 +82,21 @@
 :root { --mo-ease: cubic-bezier(.16, .84, .3, 1); }
 
 /* Hidden states (outermost targets only, never header, menu or the mobile call bar) */
-.mo main :is(h3,h4,p,li,blockquote,figcaption,form,table,dl,.bs-btn):not(:is(h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,.bs-btn,img,.bs-callbar,[data-menu],.bs-header,video) *):not(.mo-in) {
+.mo main :is(h3,h4,p,li,blockquote,figcaption,form,table,dl,details,.bs-btn,.overflow-x-auto,.ct-scroller,.hb-photorow):not(:is(h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,details,.bs-btn,.overflow-x-auto,.ct-scroller,.hb-photorow,img,.bs-callbar,[data-menu],.bs-header,video) *):not(.mo-in) {
   opacity: 0; transform: translate3d(0, 18px, 0);
 }
-.mo main h2:not(:is(h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,.bs-btn,img,.bs-callbar,[data-menu],.bs-header,video) *):not(.mo-in) {
+.mo main h2:not(:is(h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,details,.bs-btn,.overflow-x-auto,.ct-scroller,.hb-photorow,img,.bs-callbar,[data-menu],.bs-header,video) *):not(.mo-in) {
   clip-path: inset(0 0 100% 0); transform: translate3d(0, .45em, 0);
 }
 /* H1 moves only (no fade or mask) so the main headline counts as painted from the first frame */
 .mo main h1:not(.mo-in) { transform: translate3d(0, 22px, 0); }
-.mo main img:not(:is(h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,.bs-btn,.bs-callbar,[data-menu],.bs-header,video) *):not(.mo-in) {
+.mo main img:not(:is(h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,details,.bs-btn,.overflow-x-auto,.ct-scroller,.hb-photorow,.bs-callbar,[data-menu],.bs-header,video) *):not(.mo-in) {
   clip-path: inset(0 0 100% 0);
 }
-.mo main [aria-hidden="true"]:is(.h-px,.h-\[2px\]):not(:is(h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,.bs-btn,img,.bs-callbar,[data-menu],.bs-header,video) *):not(.mo-in) {
+.mo main [aria-hidden="true"]:is(.h-px,.h-\[2px\]):not(:is(h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,details,.bs-btn,.overflow-x-auto,.ct-scroller,.hb-photorow,img,.bs-callbar,[data-menu],.bs-header,video) *):not(.mo-in) {
   scale: 0 1; transform-origin: left center;
 }
-.mo main [aria-hidden="true"].pointer-events-none:has(> span.bg-royal):not(:is(h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,.bs-btn,img,.bs-callbar,[data-menu],.bs-header,video) *):not(.mo-in) {
+.mo main [aria-hidden="true"].pointer-events-none:has(> span.bg-royal):not(:is(h1,h2,h3,h4,p,li,blockquote,figcaption,form,table,dl,details,.bs-btn,.overflow-x-auto,.ct-scroller,.hb-photorow,img,.bs-callbar,[data-menu],.bs-header,video) *):not(.mo-in) {
   opacity: 0;
 }
 
